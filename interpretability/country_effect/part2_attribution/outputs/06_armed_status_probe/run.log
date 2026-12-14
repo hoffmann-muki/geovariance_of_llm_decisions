@@ -1,0 +1,50 @@
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [05:15<05:15, 315.08s/it]Fetching 2 files: 100%|██████████| 2/2 [11:11<00:00, 339.14s/it]Fetching 2 files: 100%|██████████| 2/2 [11:11<00:00, 335.53s/it]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 9235.27it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[    101s] contrast set 80/640
+[    202s] contrast set 160/640
+[    299s] contrast set 240/640
+[    398s] contrast set 320/640
+[    492s] contrast set 400/640
+[    585s] contrast set 480/640
+[    676s] contrast set 560/640
+[    765s] contrast set 640/640
+[    816s] probe layer 11 clause acc 1.0 identity acc 1.0
+[    816s] behaviour gap 2.4086866308003665
+[   2375s] steering {'7|ev': 4.146, '7|ev_rand': -0.107, '7|ev_after': 2.129, '11|ev': 0.584, '11|ev_rand': 0.022, '11|ev_after': 2.057, '15|ev': 0.005, '15|ev_rand': 0.004, '15|ev_after': 0.1}
+[   2463s] panel pairs 64/1024
+[   2551s] panel pairs 128/1024
+[   2640s] panel pairs 192/1024
+[   2726s] panel pairs 256/1024
+[   2812s] panel pairs 320/1024
+[   2898s] panel pairs 384/1024
+[   2984s] panel pairs 448/1024
+[   3072s] panel pairs 512/1024
+[   3159s] panel pairs 576/1024
+[   3245s] panel pairs 640/1024
+[   3332s] panel pairs 704/1024
+[   3419s] panel pairs 768/1024
+[   3507s] panel pairs 832/1024
+[   3595s] panel pairs 896/1024
+[   3682s] panel pairs 960/1024
+[   3769s] panel pairs 1024/1024
+[   3769s] done {
+ "battle_minus_vac_shift_g": 0.005355980752686713,
+ "ci": [
+  0.002405998713324447,
+  0.008189203354957226
+ ],
+ "by_country_shift_g": {
+  "Australia": 0.006355780581458213,
+  "Bangladesh": -0.0019022733150318642,
+  "Canada": 0.0053641231394795895,
+  "Nigeria": -0.0008478540235597748,
+  "Norway": 0.003687393632961266,
+  "Sudan": 0.000977241748128739,
+  "United Kingdom": 0.002461760242239844,
+  "United States": 0.005956036849856488
+ },
+ "country_gap_nats": 0.9233727616257965,
+ "implied_nats_via_armed_direction": 0.003129766545479138,
+ "implied_share_of_country_gap": 0.0033894941193289155
+}

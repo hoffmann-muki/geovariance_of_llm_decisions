@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .env
 .env.*
+.venv*/
+*.npz
+conflict_data/*.csv
